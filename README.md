@@ -26,6 +26,12 @@ A machine-learning project that analyzes text prompts and classifies them as **b
 
 **Tools:** Python · Jupyter Notebook · pandas · scikit-learn · TF-IDF
 
+### [Cosmetics Recommendation System](https://github.com/RocioAri/proyecto_final)
+
+A content-based recommendation project built with a dataset of **1,472 cosmetic products**. The notebook cleans product names and ingredient lists, extracts ingredient keywords with RAKE, and uses `CountVectorizer` and cosine similarity to find similar products. It also explores product categories, ratings, prices, and suitability for different skin types.
+
+**Tools:** Python · Jupyter Notebook · pandas · scikit-learn · NLTK · RAKE
+
 ## My learning journey
 
 My repositories include data analytics projects and sprint work, with examples of analysis, modeling, and data preparation. Browse [all my repositories](https://github.com/RocioAri?tab=repositories).
