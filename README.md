@@ -4,7 +4,7 @@
 
 ### Data Analyst | Python · Machine Learning · Text Mining
 
-I’m a data analytics professional with hands-on experience exploring, preparing, and modeling data. I use Python and machine-learning techniques to uncover patterns, answer questions, and communicate useful insights. I’m currently open to data analytics opportunities.
+I’m a data analytics professional with hands-on experience exploring, preparing, and modeling data. I use Python, SQL Power BI, and machine-learning techniques to uncover patterns, answer questions, and communicate useful insights. I’m currently open to data analytics opportunities.
 
 [GitHub](https://github.com/RocioAri) · [LinkedIn](https://www.linkedin.com/in/roc%C3%ADoarias/)
 
